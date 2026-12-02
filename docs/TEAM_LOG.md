@@ -20,6 +20,10 @@ Things waiting on someone. Remove an item, in the same commit, when it's done.
 
 ## 2026-12-02
 
+### Suryansh: photos in the README
+- `docs/images/testbed.jpg` (the two laptops and the phone running) under the README intro, and `docs/images/dashboard.png` (live dashboard, cropped to the page) in a new README "Dashboard" section. Public repo refreshed.
+- Debayush: nothing required.
+
 ### Suryansh: repos renamed; the public one is now `EdgeAI`
 - On GitHub, the working repo is renamed `EdgeAI` → `EdgeAI-private` (still private, PRs #1–4 and all branches kept), and the public copy `EdgeAI-Carbon` → `EdgeAI`. Public link: https://github.com/Suryansh-Mittal/EdgeAI. Commits there use GitHub noreply emails.
 - Keep working in `EdgeAI-private`; Suryansh refreshes the public repo from its `main`. `docs/demo_startup.md` A1/A4 updated.

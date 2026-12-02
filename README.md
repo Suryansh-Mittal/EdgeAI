@@ -7,6 +7,10 @@ A scheduler receives an image and a latency limit, predicts for every available 
 will take and how much CO₂ it will emit (from live grid carbon intensity), and sends the work to the
 **lowest-carbon node that still meets the deadline**.
 
+![The testbed: scheduler laptop with the dashboard (left), the phone edge node (middle), and the laptop running edge2 and the three emulated cloud regions in Docker (right)](docs/images/testbed.jpg)
+
+*Left: scheduler laptop with the live dashboard. Middle: the phone (Edge 1). Right: the laptop running Edge 2 and the three cloud regions (Mumbai, us-east-1, Stockholm) in Docker.*
+
 ## Result
 
 Full comparison, 7 policies × 3 repeats, 3,493 requests, live Electricity Maps data
@@ -48,6 +52,12 @@ For every healthy node:
 - Every decision and **every candidate** is logged to SQLite; a live dashboard reads it.
 
 All parameters, measured or estimated (⚑), are in [`config.toml`](config.toml).
+
+## Dashboard
+
+![Live dashboard: requests served, µg CO₂ per inference, saving vs cloud-only, share within the latency limit, decision time, and each node's state](docs/images/dashboard.png)
+
+The Streamlit dashboard reads the decision log every 10 s: headline numbers, then per node its status, queue, learned RTT and service time, and live grid carbon intensity with its data tier.
 
 ## Code map
 
